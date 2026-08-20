@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1785359898411,
+      "tag": "0000_fantastic_victor_mancha",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1785360217174,
+      "tag": "0001_jittery_luminals",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1785442018644,
+      "tag": "0002_overjoyed_wallow",
+      "breakpoints": true
+    }
+  ]
+}
